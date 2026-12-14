@@ -1,0 +1,39 @@
+/* Lantern Fishing — phone-first layout, big touch targets. */
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+body {
+  margin: 0; background: #0d1b22; color: #f3ead2;
+  font-family: system-ui, -apple-system, sans-serif;
+  display: flex; justify-content: center;
+}
+main { width: min(100vw, 520px); padding: 10px; }
+h1 { font-size: 20px; margin: 4px 0 2px; letter-spacing: .02em; }
+.sub { opacity: .75; font-size: 13px; margin-bottom: 8px; }
+#hud { display: flex; gap: 8px; margin: 8px 0; }
+.pill {
+  flex: 1; background: #17303a; border: 1px solid #2b4c57;
+  border-radius: 12px; padding: 8px; text-align: center; font-size: 13px;
+}
+.pill b { display: block; font-size: 18px; color: #ffd83d; }
+canvas {
+  width: 100%; aspect-ratio: 4/5; display: block; border-radius: 18px;
+  background: linear-gradient(#f7c873 0 34%, #2e7d8c 34% 100%);
+  touch-action: none; box-shadow: 0 10px 30px rgba(0,0,0,.35);
+}
+#msg { min-height: 44px; text-align: center; padding: 10px 6px; font-size: 15px; }
+button {
+  width: 100%; padding: 16px; border: 0; border-radius: 14px;
+  background: #ffd83d; color: #24300f; font-size: 18px; font-weight: 700;
+  touch-action: none; user-select: none; -webkit-user-select: none;
+}
+button:active { transform: scale(.99); }
+#log {
+  margin-top: 12px; background: #13272f; border: 1px solid #2b4c57;
+  border-radius: 14px; padding: 10px 14px;
+}
+#log h2 { font-size: 15px; margin: 2px 0 8px; color: #ffd83d; }
+#log-total { float: right; color: #f3ead2; font-size: 13px; }
+#log-list { list-style: none; margin: 0; padding: 0; font-size: 14px; line-height: 1.7; }
+#log-list li { display: flex; justify-content: space-between; }
+#log-list li.empty { opacity: .6; justify-content: center; }
+#log-list .pts { color: #ffd83d; font-weight: 700; }
+#dex { font-size: 12px; opacity: .85; text-align: center; margin-top: 8px; line-height: 1.6; }

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Lantern Fishing — Teek's Pond</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🎣%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main>
+  <h1>🎣 Lantern Fishing</h1>
+  <div class="sub">Teek the lamplighter frog, off duty at the pond. Tap to cast, tap when it bites, then hold &amp; release to keep the fish in the green.</div>
+  <div id="hud">
+    <div class="pill">Score<b id="score">0</b></div>
+    <div class="pill">Caught<b id="caught">0</b></div>
+    <div class="pill">Casts left<b id="casts">12</b></div>
+  </div>
+  <canvas id="c" width="480" height="600"></canvas>
+  <div id="msg">Tap CAST — aim for the ripples.</div>
+  <button id="btn" type="button">CAST</button>
+  <section id="log" aria-label="Day log">
+    <h2>📒 Day log <span id="log-total"></span></h2>
+    <ul id="log-list"><li class="empty">Nothing yet — the pond is waiting.</li></ul>
+    <div id="dex"></div>
+  </section>
+</main>
+<script type="module" src="js/game.js"></script>
+</body>
+</html>
